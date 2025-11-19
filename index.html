@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>देवकी इन्फोटेक - कॉम्प्युटर आणि CCTV सेवा</title>
+    <style>
+        /* CSS for simple, clean, and responsive design */
+        :root {
+					--primary-color: #d81b60; 
+					--secondary-color: #0d47a1; 
+					--text-color: #333;
+					/* REDUCED OPACITY HERE: changed from 0.9 to 0.7 */
+					--background-light: rgba(255, 255, 255, 0.5); /* Now 70% opaque white */
+					--background-dark: #222;
+					--overlay-color: rgba(0, 0, 0, 0.6); 
+			  }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif; /* Basic fallback font */
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-color);
+            /* Set the actual shop image as background */
+            background-image: url('Actual Photo of the shop.jpeg');
+            background-size: cover; /* Cover the entire viewport */
+            background-attachment: fixed; /* Keep background fixed when scrolling */
+            background-position: center center; /* Center the background image */
+            background-repeat: no-repeat;
+        }
+
+        /* Overlay for content to ensure readability */
+        .content-overlay {
+            background-color: var(--background-light); /* Semi-transparent white */
+            padding: 20px 0;
+            margin-bottom: 20px; /* Space between sections */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        header {
+            background: var(--background-dark);
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .logo-container {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 0.5rem;
+            border-radius: 50%;
+            background-color: white; /* Match the logo background */
+        }
+
+        .logo {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            text-shadow: 1px 1px 2px #000;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+            border-bottom: 3px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            overflow: hidden;
+            padding: 0; /* No padding here, handled by .content-overlay */
+        }
+
+        /* Removed #hero section as a distinct section, shop photo is now background */
+        /* The shop photo is now the background of the body */
+
+        /* Services Section */
+        #services {
+            text-align: center;
+        }
+
+        .services-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            list-style: none;
+            text-align: left;
+            margin-top: 1rem;
+        }
+
+        .services-list li {
+            background: #fff;
+            padding: 10px 15px;
+            border: 1px solid var(--primary-color);
+            border-radius: 5px;
+            flex: 1 1 200px; /* Flexible item size */
+            font-size: 1.1rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            color: var(--text-color);
+        }
+
+        .services-list li::before {
+            content: '►';
+            color: var(--primary-color);
+            font-weight: bolder;
+            margin-right: 10px;
+        }
+
+        /* Gallery/Banner Section */
+        #gallery {
+            text-align: center;
+        }
+        
+        .gallery-images {
+            display: flex;
+            flex-direction: column; /* Stack vertically by default */
+            align-items: center; /* Center items when stacked */
+            gap: 20px;
+            margin-top: 1rem;
+        }
+
+        .gallery-item {
+            width: 100%; /* Take full width when stacked */
+            max-width: 450px; /* Keep a reasonable max width */
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Contact Section */
+        #contact {
+            text-align: center;
+        }
+
+        .contact-info {
+            background: var(--secondary-color);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 2.0;
+        }
+
+        .contact-info p {
+            margin: 0.5rem 0;
+            font-weight: bold;
+        }
+
+        .contact-info a {
+            color: #ffeb3b; /* Yellow for visibility */
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--background-dark);
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            .services-list {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .services-list li {
+                flex: none;
+            }
+            .gallery-images {
+                flex-direction: column; /* Ensure vertical stacking on small screens */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="Devaki Infotech logo.jpeg" alt="देवकी इन्फोटेक लोगो" class="logo">
+        </div>
+        <h1>देवकी इन्फोटेक</h1>
+        <p>कॉम्प्युटर सेल्स & सर्व्हिसेस (CCTV & सिक्युरिटी सिस्टीम)</p>
+    </header>
+
+    <div class="content-overlay">
+        <section id="services" class="container">
+            <h2>विक्री आणि सेवा (दुरुस्ती)</h2>
+            <ul class="services-list">
+                <li>CCTV कॅमेरा</li>
+                <li>लॅपटॉप</li>
+                <li>प्रिंटर</li>
+                <li>पेनड्राईव्ह</li>
+                <li>हार्डडिस्क</li>
+                <li>फॉर्मेटिंग</li>
+                <li>WiFi कॅमेरा</li>
+                <li>कॉम्प्युटर</li>
+                <li>स्कॅनर</li>
+                <li>कीबोर्ड - माऊस</li>
+                <li>LED मॉनिटर</li>
+                <li>Anti-Virus (अँटी-व्हायरस)</li>
+            </ul>
+        </section>
+    </div>
+
+    <div class="content-overlay">
+        <section id="gallery" class="container">
+            <h2>उत्पादने आणि सेवा</h2>
+            <div class="gallery-images">
+                <div class="gallery-item">
+                    <img src="Portrait style Devaki InfoTech contact and services provided image.jpeg" alt="देवकी इन्फोटेक सेवा आणि उत्पादने (पोर्ट्रेट)" class="service-image-portrait">
+                </div>
+                <div class="gallery-item">
+                    <img src="Landascape style Devaki InfoTech contact and services provided image.jpeg" alt="देवकी इन्फोटेक सेवा आणि उत्पादने (लँडस्केप)" class="service-image-landscape">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="content-overlay">
+        <section id="contact" class="container">
+            <h2>संपर्क साधा</h2>
+            <div class="contact-info">
+                <p><strong>भूषण चौधरी</strong></p>
+                <p>मोबाईल: <a href="tel:8600689060">८६००६८९०६०</a></p>
+                <p>पत्ता:</p>
+                <p>शॉप नं ४२ इनडोअर हॉल समोर</p>
+                <p>स्टेडियम देवपूर धुळे ४२४००२</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© २०२५ देवकी इन्फोटेक. सर्व हक्क सुरक्षित. | Developed for Devaki Infotech.</p>
+    </footer>
+
+</body>
+</html>
